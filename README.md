@@ -1,8 +1,8 @@
-# plutosdr-m2k-drivers-win
+# plutosdr-m2k-drivers-Windows on ARM
 
-Windows USB drivers for PlutoSDR & M2k
+Original Project pages: https://github.com/analogdevicesinc/scopy
 
-Latest Release : [![GitHub release](https://img.shields.io/github/release/analogdevicesinc/plutosdr-m2k-drivers-win.svg)](https://github.com/analogdevicesinc/plutosdr-m2k-drivers-win/releases/latest)
+Original Driver Source: https://github.com/analogdevicesinc/scopy/tree/main/ci/windows/drivers
 
 Supported Hardware
 * ADALM-PLUTO
@@ -10,14 +10,5 @@ Supported Hardware
 * Generic IIO/Serial Console device using VID_0456&PID_B671
 
 Release History
-* v0.5
-  * Fix package installer on Windows 32-bit
-* v0.6 (No need to update from v0.5)
-  * Add reference to M2k onto the wizard pages (no functional changes)
-  * Force DPInst to install the driver even if the driver that is currently installed is a better match than the new driver
-* v0.7
-  * Removed language nodes from dpinst.xml, this should fix this Error: "The current language is not supported by the Device Driver Installation Wizard)"
-* v0.8
-  * New device support
-* v0.9
-  * Support for Windows 8.1 (no need to update in case you're not using Windows 8.1)
+* v0.1
+  * Started porting the driver for Windows on ARM. Added ARM64-related sections to the INF files, and removed the syntax for copying co-installer files (WdfCoInstaller01011.dll, WinUSBCoInstaller2.dll) and performing registry registration for pluto-dfu.inf and pluto-usbd.inf. Vibe coding is included and driver re-signing and testing are required.
